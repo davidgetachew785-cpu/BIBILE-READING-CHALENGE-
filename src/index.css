@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+}
+
+.markdown-body h3 {
+  @apply text-2xl font-serif font-medium tracking-tight mb-6 mt-12 text-white;
+}
+
+.markdown-body h4 {
+  @apply text-lg font-sans font-bold uppercase tracking-widest mb-4 mt-8 text-indigo-400;
+}
+
+.markdown-body p {
+  @apply text-slate-400 leading-relaxed mb-6 text-lg font-light;
+}
+
+.markdown-body ul, .markdown-body ol {
+  @apply mb-8 space-y-4 text-slate-400 text-lg font-light;
+}
+
+.markdown-body li {
+  @apply ml-6 list-disc;
+}
+
+.markdown-body strong {
+  @apply font-bold text-slate-200;
+}
